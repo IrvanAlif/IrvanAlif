@@ -46,7 +46,7 @@ Always learning, building projects, and improving my development skills.
 
 ## Development Tools
 
-<img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,figma,canva,postman&theme=dark&perline=7" alt="Development Tools" />
+<img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,figma,postman&theme=dark&perline=7" alt="Development Tools" />
 
 <br/><br/>
 
