@@ -41,9 +41,6 @@ Mahasiswa Sistem Informasi di Universitas Mulawarman yang fokus membangun web da
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/IrvanAlif/IrvanAlif/main/profile-summary-card-output/tokyonight/3-stats.svg" height="170" alt="GitHub Stats" />
-<img src="https://raw.githubusercontent.com/IrvanAlif/IrvanAlif/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="170" alt="Most Commit Language" />
-
 <img src="https://streak-stats.demolab.com?user=IrvanAlif&theme=tokyonight&hide_border=true&background=0d1117" height="170" alt="Streak" />
 
 </div>
