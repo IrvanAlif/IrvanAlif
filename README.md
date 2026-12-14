@@ -77,12 +77,6 @@ Always learning, building projects, and improving my development skills.
 
 <img src="https://ghchart.rshah.org/0284C7/IrvanAlif" width="85%" alt="Contribution Chart" />
 
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=IrvanAlif&color=0284C7&style=flat-square&label=PROFILE+VIEWS)
-
-<br/><br/>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:082F49,50:0284C7,100:38BDF8&height=115&section=footer" width="100%" alt="Footer" />
 
 </div>
